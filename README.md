@@ -14,6 +14,8 @@ A web map that helps someone choose a location before opening a shop: where each
 - Areas with activity and few businesses of the chosen type
 - Parking, schools and malls within a chosen distance
 - A printable report and CSV export
+- A card for every place with its sources and their dates
+- One request to add, remove or correct several shops at once, checked before the map changes
 
 ## How it works
 
