@@ -1,22 +1,49 @@
-# Where to open a shop in Bahrain
+# Shop Location Map
 
-A web map that helps someone choose a location before opening a shop: where each type of business is crowded, where there is room, how two areas compare and what is around an exact spot. English and Arabic.
+> Where to open a shop in Bahrain, by area, in English and Arabic.
 
-![Explore](screenshots/desktop-explore.png)
-![Around a spot](screenshots/desktop-nearby.png)
-![Compare two areas](screenshots/desktop-compare.png)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-<img src="screenshots/phone-explore.png" width="260" alt="Phone view">
+## Overview
 
-## What it shows
+A web map that helps someone choose a location before opening a shop: where each type of business is crowded, where there is room, how two areas compare and what is around an exact spot.
+
+## Features
 
 - Counts and density by area for seven business types
 - Areas with activity and few businesses of the chosen type
 - Parking, schools and malls within a chosen distance
 - A printable report and CSV export
 
-## Data
+## How it works
 
-Businesses, malls and schools: Bahrain Open Data Portal (data.gov.bh), Information and eGovernment Authority, dated 2026-04-28.
-Land, roads, areas and parking: OpenStreetMap contributors (ODbL) through Overture Maps Foundation.
-It is not a live feed, and area borders are approximate.
+```mermaid
+flowchart LR
+    A[Government open data] --> C[Weekly build and checks]
+    B[OpenStreetMap via Overture] --> C
+    C --> D[Website]
+    D --> E[Map and reports in the browser]
+```
+
+## Screenshots
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="images/map1.jpg" alt="Explore"><br><sub>Explore</sub></td>
+<td width="50%" align="center"><img src="images/map2.jpg" alt="Around a spot"><br><sub>Around a spot</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/map3.jpg" alt="Compare two areas"><br><sub>Compare two areas</sub></td>
+<td width="50%" align="center"><img src="images/map4.jpg" alt="Phone view" width="220"><br><sub>Phone view</sub></td>
+</tr>
+</table>
+
+## Tech stack
+
+- TypeScript and Vite
+- SVG map
+- Python data build
+- GitHub Actions
+
+> [!NOTE]
+> Business data: Bahrain Open Data Portal (data.gov.bh), dated 2026-04-28. Land and roads: OpenStreetMap contributors (ODbL) through Overture Maps Foundation. It is not a live feed, and area borders are approximate.
