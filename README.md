@@ -21,7 +21,7 @@ A web map that helps someone choose a location before opening a shop: where each
 
 ```mermaid
 flowchart LR
-    A[Government open data] --> C[Weekly build and checks]
+    A[Government open data] --> C[Daily build and checks]
     B[OpenStreetMap via Overture] --> C
     C --> D[Website]
     D --> E[Map and reports in the browser]
