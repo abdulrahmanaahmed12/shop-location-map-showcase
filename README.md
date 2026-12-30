@@ -18,6 +18,10 @@ A web map that helps someone choose a location before opening a shop: where each
 - One request to add, remove or correct several shops at once, checked before the map changes
 - English and Arabic, and a one-tap way to report a problem
 - Search an area, use your location, share a view by link, add it to the home screen
+- Find a shop or a chain by name, in either language
+- What an area is short of, against the mix across Bahrain
+- Save up to three spots and compare them side by side
+- Opens without a connection after the first visit
 - Data rebuilt and checked every day, with no manual step
 
 ## How it works
@@ -40,6 +44,14 @@ flowchart LR
 <tr>
 <td width="50%" align="center"><img src="images/map3.jpg" alt="Compare two areas"><br><sub>Compare two areas</sub></td>
 <td width="50%" align="center"><img src="images/map4.jpg" alt="Phone view" width="220"><br><sub>Phone view</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/map5.jpg" alt="What is scarce in an area"><br><sub>What is scarce in an area</sub></td>
+<td width="50%" align="center"><img src="images/map6.jpg" alt="Find by name"><br><sub>Find by name</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/map7.jpg" alt="Saved spots"><br><sub>Saved spots compared</sub></td>
+<td></td>
 </tr>
 </table>
 
