@@ -16,6 +16,8 @@ A web map that helps someone choose a location before opening a shop: where each
 - A printable report and CSV export
 - A card for every place with its sources and their dates
 - One request to add, remove or correct several shops at once, checked before the map changes
+- English and Arabic, and a one-tap way to report a problem
+- Data rebuilt and checked every day, with no manual step
 
 ## How it works
 
