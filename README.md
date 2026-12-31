@@ -13,7 +13,7 @@ A web map that helps someone choose a location before opening a shop: where each
 - Counts and density by area for seven business types
 - Ranks areas by what matters to you: little competition, activity, parking, schools, malls
 - Shows how a spot compares with the rest of Bahrain and what is around it
-- Parking, schools, malls and the nearest main road within a chosen distance
+- Parking, schools, malls and the nearest main road and how far a short walk gets within a chosen distance
 - A printable report and CSV export
 - A card for every place with its sources and their dates
 - One request to add, remove or correct several shops at once, checked before the map changes
