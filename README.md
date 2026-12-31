@@ -11,7 +11,8 @@ A web map that helps someone choose a location before opening a shop: where each
 ## Features
 
 - Counts and density by area for seven business types
-- Areas with activity and few businesses of the chosen type
+- Ranks areas by what matters to you: little competition, activity, parking, schools, malls
+- Shows how a spot compares with the rest of Bahrain and what is around it
 - Parking, schools and malls within a chosen distance
 - A printable report and CSV export
 - A card for every place with its sources and their dates
@@ -51,7 +52,7 @@ flowchart LR
 </tr>
 <tr>
 <td width="50%" align="center"><img src="images/map7.jpg" alt="Saved spots"><br><sub>Saved spots compared</sub></td>
-<td></td>
+<td width="50%" align="center"><img src="images/map8.jpg" alt="Pick areas"><br><sub>Areas ranked by what matters to you</sub></td>
 </tr>
 </table>
 
