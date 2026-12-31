@@ -47,7 +47,7 @@ flowchart LR
 <td width="50%" align="center"><img src="images/map4.jpg" alt="Phone view" width="220"><br><sub>Phone view</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="images/map5.jpg" alt="What is scarce in an area"><br><sub>What is scarce in an area</sub></td>
+<td width="50%" align="center"><img src="images/map5.jpg" alt="Fewer than usual in an area"><br><sub>Fewer than usual in an area</sub></td>
 <td width="50%" align="center"><img src="images/map6.jpg" alt="Find by name"><br><sub>Find by name</sub></td>
 </tr>
 <tr>
